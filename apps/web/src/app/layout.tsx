@@ -47,6 +47,12 @@ export default function RootLayout({
             {/* Footer */}
             <footer className="border-t bg-white/60 backdrop-blur">
               <div className="mx-auto max-w-5xl px-4 py-6 text-sm text-gray-500 flex items-center justify-between">
+                <a href="/privacy" className="underline">
+                  Privacy Policy
+                </a>
+                <a href="/terms" className="underline">
+                  Terms of Service
+                </a>
                 <span>© {new Date().getFullYear()} EventManager</span>
                 <span className="hidden sm:block">All Rights Reserved</span>
               </div>
