@@ -57,7 +57,7 @@ export default async function AdminPage() {
           </thead>
 
           <tbody>
-            {users.map((u) => (
+            {users.map((u: any) => (
               <tr key={u.id} className="border-b last:border-b-0">
                 <td className="p-3">{u.name ?? "—"}</td>
                 <td className="p-3">{u.email}</td>
